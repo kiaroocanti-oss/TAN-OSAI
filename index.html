@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAN OSAI - Alight Motion Premium</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+    }
+    header {
+      background: rgba(0,0,0,0.4);
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      letter-spacing: 2px;
+      color: #00eaff;
+    }
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .hero h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 16px;
+      opacity: 0.8;
+    }
+    .pricing {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 40px auto;
+      flex-wrap: wrap;
+    }
+    .plan {
+      background: rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 20px;
+      width: 240px;
+      text-align: center;
+      transition: transform .3s;
+    }
+    .plan:hover {
+      transform: translateY(-6px);
+    }
+    .plan h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+      color: #00eaff;
+    }
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .btn {
+      background: #00eaff;
+      color: #000;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #00bcd4;
+    }
+    .payment {
+      text-align: center;
+      margin: 50px auto;
+    }
+    .payment h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+    .payment img {
+      max-width: 250px;
+      border-radius: 12px;
+      border: 4px solid #00eaff;
+    }
+    footer {
+      background: rgba(0,0,0,0.4);
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TAN OSAI</h1>
+    <p>Alight Motion Premium • No Watermark • Full Fitur</p>
+  </header>
+
+  <section class="hero">
+    <h2>Dapatkan Alight Motion Premium</h2>
+    <p>Paket murah, legal, dan mudah. Pilih sesuai kebutuhan Anda.</p>
+  </section>
+
+  <section class="pricing">
+    <div class="plan">
+      <h3>Paket Bulanan</h3>
+      <div class="price">Rp 5.000</div>
+      <p>Akses Premium 1 Bulan</p>
+      <button class="btn" onclick="buy('Bulanan')">Beli Sekarang</button>
+    </div>
+    <selection class ="princing">
+      <div class="plant">
+        <h3> JASA BIKIN INTRO / WM</h3>
+        <div class="price">Rp2.000</div>
+        <p> Setiap pembelian Free cc</p>
+        <button class="btn" onclick="buy
+        ('Watermark Wm untuk buay pp /jj min')"></button>Buy now</button>
+      </div>
+    <div class="plan">
+      <h3>Paket Tahunan</h3>
+      <div class="price">Rp 10.000</div>
+      <p>Akses Premium 1 Tahun</p>
+      <button class="btn" onclick="buy('Tahunan')">Beli Sekarang</button>
+    </div>
+  </section>
+
+  <section class="payment">
+    <h2>Pembayaran via QRIS (Dana & Gopay)</h2>
+    <img src="qris-example.png" alt="QRIS Pembayaran">
+    <p style="margin-top:10px; font-size:14px; opacity:0.8;">Scan QRIS dengan Dana atau Gopay untuk melanjutkan pembayaran.</p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> TAN OSAI — Alight Motion Premium
+  </footer>
+
+  <script>
+    document.getElementById("year").innerText = new Date().getFullYear();
+    function buy(plan) {
+      const pesan = encodeURIComponent(
+        "Halo Admin TAN OSAI, saya ingin membeli paket " + plan + " Alight Motion Premium."
+      );
+      window.open("https://wa.me/6282338868723?text=" + pesan, "_blank");
+    }
+  </script>
+</body>
+</html>
